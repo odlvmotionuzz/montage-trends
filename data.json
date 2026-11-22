@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-11-21",
+    "updated":  "2026-11-22",
     "trends":  [
                    {
                        "name":  "Микро-истории \u003c 7 сек",
@@ -87,9 +87,9 @@
                        "dirKey":  "short",
                        "status":  "🔥",
                        "first":  "2026-11-18",
-                       "last":  "2026-11-21",
-                       "count":  4,
-                       "note":  "Virlo 29.10: на пике, 52 автора/нед (было 69); ремикс Diana Ross; 20.11 — Virlo: Peaking, 613 роликов с 23.08; 21.11 — 619"
+                       "last":  "2026-11-22",
+                       "count":  5,
+                       "note":  "Virlo 29.10: на пике, 52 автора/нед (было 69); ремикс Diana Ross; 20.11 — Virlo: Peaking, 613 роликов с 23.08; 21.11 — 619; 22.11 — 624 (first seen 27.08)"
                    },
                    {
                        "name":  "Семейство «loading»-переходов (makeup loading %, 0→100 Loading Transformation, Halloween Costume Loading Reveal)",
@@ -97,9 +97,9 @@
                        "dirKey":  "short",
                        "status":  "🔥",
                        "first":  "2026-11-20",
-                       "last":  "2026-11-21",
-                       "count":  2,
-                       "note":  "Virlo 20.11: makeup loading Peaking, с 22.09, 659; 21.11 — 664 + вариации на другие поводы в списке"
+                       "last":  "2026-11-22",
+                       "count":  3,
+                       "note":  "Virlo 20.11: makeup loading Peaking, с 22.09, 659; 21.11 — 664; 22.11 — 669"
                    },
                    {
                        "name":  "«My Moon My Man» couple montage",
@@ -107,19 +107,39 @@
                        "dirKey":  "short",
                        "status":  "📈",
                        "first":  "2026-11-20",
-                       "last":  "2026-11-21",
-                       "count":  2,
-                       "note":  "Virlo 21.11: Rising, first seen 26.10, 1 290 роликов / 1 268 авторов (№3 месяца)"
+                       "last":  "2026-11-22",
+                       "count":  3,
+                       "note":  "Virlo: Rising, first seen 26.10; 21.11 — 1 290; 22.11 — 1 360 роликов / 1 336 авторов (№2 месяца)"
                    },
                    {
-                       "name":  "Рождественские переходы под сезонные треки (Mariah Carey «It\u0027s Time», «Last Christmas X Phat»)",
+                       "name":  "Рождественский контент в TikTok (танцы «Last Christmas X Phat», «How Christmas Dances Will Look This Year»)",
+                       "dir":  "Short-form",
+                       "dirKey":  "short",
+                       "status":  "📈",
+                       "first":  "2026-11-21",
+                       "last":  "2026-11-22",
+                       "count":  2,
+                       "note":  "Virlo 21.11: без стадии/цифр; 22.11 — Mariah Carey «It\u0027s Time» из списка пропал, добавились рождественские танцы"
+                   },
+                   {
+                       "name":  "«While they\u0027re out partying btw» (контраст «они тусуются — я…»)",
                        "dir":  "Short-form",
                        "dirKey":  "short",
                        "status":  "🆕",
-                       "first":  "2026-11-21",
-                       "last":  "2026-11-21",
+                       "first":  "2026-11-22",
+                       "last":  "2026-11-22",
                        "count":  1,
-                       "note":  "Virlo 21.11: в списке без стадии/цифр — начало сезонного цикла"
+                       "note":  "Virlo 22.11: Peaking, first seen 11.10, 1 087 роликов / 1 067 авторов"
+                   },
+                   {
+                       "name":  "«He wanna pay full price» (звук из SNL)",
+                       "dir":  "Short-form",
+                       "dirKey":  "short",
+                       "status":  "🆕",
+                       "first":  "2026-11-22",
+                       "last":  "2026-11-22",
+                       "count":  1,
+                       "note":  "Virlo 22.11: Fresh, first seen 08.11, 592 ролика"
                    },
                    {
                        "name":  "Переход-смена образа под «You Rock My World» (Michael Jackson)",
@@ -200,6 +220,16 @@
                        "last":  "2026-11-21",
                        "count":  7,
                        "note":  "Вендорские обзоры 2026; №1 в списках. Контрсигнал advids: в UI-видео доля упала (28/60 в Q1 → 14/40 апр–авг). 17.11 — сдвиг к «осмысленному» движению вместо хаоса; 21.11 — fueler (прогноз 2027): простое движение дешевеет, ценность — концепция/тайминг/полировка"
+                   },
+                   {
+                       "name":  "AE Beta 27.1: переписанное управление слоями (хэндлы)",
+                       "dir":  "Motion",
+                       "dirKey":  "motion",
+                       "status":  "🆕",
+                       "first":  "2026-11-22",
+                       "last":  "2026-11-22",
+                       "count":  1,
+                       "note":  "Adobe Community: с билда 27.1.0.028; отзывы смешанные (Mac быстрее, Windows без разницы)"
                    },
                    {
                        "name":  "Несовместимость Cineware AE 2027 ↔ C4D 2027",
@@ -337,9 +367,9 @@
                        "dirKey":  "cinema",
                        "status":  "📈",
                        "first":  "2026-11-07",
-                       "last":  "2026-11-19",
-                       "count":  8,
-                       "note":  "19.11 — System1 (12.11): Coca-Cola AI 5.7★, Spike 1.66 (3-й в топ-12), System1: данных об AI мало; Бэклэш 2025: McDonald\u0027s NL. 2026: Coca-Cola AI 3-й год (The Drum 09.11: «вопреки бэклэшу», колонка-мнение); в обзоре Creative Boom ни один из 18 UK-роликов не заявлен как AI; 18.11 — Creative Bloq: «AI slop — новая традиция», CMO Coca-Cola: дешевле и быстрее"
+                       "last":  "2026-11-22",
+                       "count":  9,
+                       "note":  "22.11 — 5.7★ Coca-Cola 2026 = неформальный тест Tindall (300 чел.), официальной оценки System1 нет; 19.11 — System1 (12.11): Coca-Cola AI 5.7★, Spike 1.66 (3-й в топ-12), System1: данных об AI мало; Бэклэш 2025: McDonald\u0027s NL. 2026: Coca-Cola AI 3-й год (The Drum 09.11: «вопреки бэклэшу», колонка-мнение); в обзоре Creative Boom ни один из 18 UK-роликов не заявлен как AI; 18.11 — Creative Bloq: «AI slop — новая традиция», CMO Coca-Cola: дешевле и быстрее"
                    },
                    {
                        "name":  "Camerimage 2026 (вкл. конкурс клипов)",
@@ -370,6 +400,16 @@
                        "last":  "2026-11-21",
                        "count":  3,
                        "note":  "21.11 — ppc.land: Morrisons и Sainsbury\u0027s делят 1-е (5.9★, Spike 1.68), супермаркеты 7/12, John Lewis 5.6★; 20.11 — Aldi: 7-й подряд ролик с 5+★; System1 12.11: топ-4 — супермаркеты (Morrisons, Sainsbury\u0027s, M\u0026S, Aldi), 8 роликов 5.9★; Aldi Kevin 5.9★ 4-й раз за 5 лет (17.11)"
+                   },
+                   {
+                       "name":  "UK MVA 2026 (итоги 04.11)",
+                       "dir":  "Кино/реклама",
+                       "dirKey":  "cinema",
+                       "status":  "🆕",
+                       "first":  "2026-11-22",
+                       "last":  "2026-11-22",
+                       "count":  1,
+                       "note":  "Dazed 17.11: Rosalía «Berghain» — Best Pop Int. + Best Styling (Jose Carayol); Charli xcx — 9 номинаций; Video of the Year не подтверждён"
                    },
                    {
                        "name":  "AI-плагиат стиля в клипах (A$AP Rocky «Shroom Clouds»)",
@@ -412,14 +452,24 @@
                        "note":  "Анонс NAB 2026, GA на MAX 10.11.2026; What\u0027s new 27.0: «от монтажа к цвету без разрыва»; PetaPixel 10.11"
                    },
                    {
-                       "name":  "Монтаж по тексту Paper Edit (Premiere Beta 27.1)",
+                       "name":  "Premiere Beta 27.1 (Paper Edit — слух; цвет. метки дорожек, обновлённые Bevel)",
                        "dir":  "AI/софт",
                        "dirKey":  "ai",
                        "status":  "🆕",
                        "first":  "2026-11-21",
-                       "last":  "2026-11-21",
+                       "last":  "2026-11-22",
+                       "count":  2,
+                       "note":  "21.11 — Paper Edit только на форуме; 22.11 — vk-блог: метки на всю дорожку, Bevel/Bevel \u0026 Emboss, билд 27.1.0.38; не официально"
+                   },
+                   {
+                       "name":  "AI-видео в HDR/EXR с ключевыми кадрами (Luma Ray3.2)",
+                       "dir":  "AI/софт",
+                       "dirKey":  "ai",
+                       "status":  "🆕",
+                       "first":  "2026-11-22",
+                       "last":  "2026-11-22",
                        "count":  1,
-                       "note":  "Только сообщения на форуме Adobe Community — не подтверждено официально"
+                       "note":  "lumalabs: 16-бит HDR, EXR, 16 ключевых кадров (справка — до 64); HDR только 720p/1080p, 2–3× кредитов; дата релиза не уточнена"
                    },
                    {
                        "name":  "Длинные генерации 30 с (Kling 4.0, Seedance 2.5)",
@@ -556,13 +606,15 @@
                      "2026-11-19: Тесты System1 дают максимальные оценки и ремеслу (Aardman), и AI (Coca-Cola 5.7★) — сильнее всего с эффективностью связаны повторяющиеся персонажи/ассеты бренда, а не техника производства. Для моушн-дизайнера ценен навык делать переиспользуемые персонажи и шаблоны (mogrt) для серий. Параллельно растёт риск обвинений в AI-плагиате стиля (клип A$AP Rocky).",
                      "2026-11-20: Трекинговая 3D-графика и библиотеки шаблонов встраиваются прямо в монтажки (FCP + MotionVFX), причём как бонус подписки, а не разовой покупки. В TikTok живут «семейства» форматов (смена образа: Upside Down, Fan, загрузка в процентах) по 2–3 месяца — выгоднее делать гибкий шаблон под формат, чем под отдельный звук. Колористы параллельно отходят от шаблонного «film look» к сдержанному грейду.",
                      "2026-11-21: Удачный приём TikTok отрывается от исходного повода («загрузка» → макияж, Хэллоуин, «0→100»), а с конца ноября лента переключается на рождественские треки — выгоднее сезонный шаблон с переменными элементами. Мажорные годовые релизы софта (AE 2027 / C4D 2027) ломают межпрограммные связки — версии фиксировать на время проекта.",
+                     "2026-11-22: AI-генераторы начинают целиться в постпродакшн-пайплайн, а не только в соцсети (Luma Ray3.2: 16-бит HDR, EXR, ключевые кадры) — генерацию можно грейдить вместе с живым материалом. В TikTok рождественский сезон пока стартует с танцев, а не с переходов; рядом живут контраст-форматы с подписью («While they\u0027re out partying»).",
                      "Заметка о поиске: по short-form и рекламе выдача забита вендорскими SEO-блогами без свежих дат; надёжнее — newsroom CapCut, RedShark, Newsshooter, No Film School, Digital Production, AWN, School of Motion (Motion Mondays открывать напрямую по URL вида /blog/motion-mondays-\u003cмесяц\u003e-\u003cдень\u003e-2026), blog.google, помесячный трекер virlo.ai/trends/ГГГГ-ММ (стадии и даты трендов TikTok/IG). The Drum и Creative Bloq через WebFetch возвращают пустую страницу — брать факты из сниппетов поиска с оговоркой. По MAX/крупным событиям лучше сразу mode \"extended\"."
                  ],
     "events":  [
                    "Adobe MAX 2026 прошёл 10–12.11. Следить: выход Generative Media Tool/аудио-инструментов из беты, страницы What\u0027s New Premiere/AE; локальный MCP для CC — начало 2027.",
                    "Apple: FCP с MotionVFX вышел 17.11 (только Creator Studio); разовая покупка FCP ($299.99) новинок не получает — следить, будут ли её обновлять.",
                    "School of Motion: Figma Design for Motion — 23.11; Motion Mondays 23.11 проверить; Black Friday 27.11–02.12 (−25% годовой All-Access).",
-                   "Resolve: актуальная версия 21.2 (04.11); скидка на Studio закончилась 20.11.",
+                   "Resolve: актуальная версия 21.2 (04.11).",
+                   "Motion Mondays 23.11 — открыть напрямую по URL; UK MVA 2026 прошли 04.11 (Video of the Year не найден).",
                    "Adobe: Premiere Beta 27.1 (Paper Edit — слух с форума); Cineware AE 2027 не работает с C4D 2027 — следить за фиксом.",
                    "TikTok: начался рождественский сезон звуков/переходов — следить в virlo.ai/trends/2026-11 и 2026-12.",
                    "CapCut World London — ноябрь 2026 (точная дата не найдена). CapCut 20.0: только APK-тирдаун (04.11).",
@@ -574,6 +626,11 @@
                    "Праздничный рекламный сезон 2026: John Lewis (03.11, live-action), Coca-Cola AI (3-й год). Dior — критика за AI (дата не подтверждена). Следить за реакцией."
                ],
     "reports":  [
+                    {
+                        "date":  "2026-11-22",
+                        "preview":  "В TikTok на пике «While they\u0027re out partying btw», а в ленте набирает обороты свежий мем «He wanna pay full…",
+                        "html":  "🎬 \u003cb\u003eТренды монтажа — 22.11.2026\u003c/b\u003e\n\n⚡ \u003cb\u003eГлавное за сегодня\u003c/b\u003e\n• В TikTok на пике «While they\u0027re out partying btw», а в ленте набирает обороты свежий мем «He wanna pay full price» из SNL.\n• Luma Ray3.2 генерирует видео в 16-битном HDR с экспортом в EXR и ставит ключевые кадры внутри клипа. Это первый AI-генератор, который ближе к грейдингу, чем к соцсетям.\n• На UK MVA 2026 клип Rosalía «Berghain» забрал Best Pop Video (International) и Best Styling.\n\n📱 \u003cb\u003eShort-form\u003c/b\u003e\n• 🆕 \u003cb\u003e«While they\u0027re out partying btw».\u003c/b\u003e По Virlo (обновлён 22.11): Peaking, с 11.10, 1 087 роликов. Это контраст-формат «пока они тусуются, я…». Простая склейка двух планов с подписью, которую можно быстро адаптировать под нишу клиента. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n• 🆕 \u003cb\u003e«He wanna pay full price» (SNL).\u003c/b\u003e Fresh, первое появление 08.11, уже 592 ролика. Звук из скетча сейчас в ранней фазе: если делать ролик под него, то на этой неделе. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n• 📈 «My Moon My Man» couple montage растёт: 1 360 роликов (вчера было 1 290). Переходы со сменой образа держатся на пике: loading 669, Upside Down 624. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n• 📈 \u003cb\u003eРождество.\u003c/b\u003e К «Last Christmas X Phat Winter Dance» добавилось «How Christmas Dances Will Look This Year». Mariah Carey «It\u0027s Time» из списка пропал, так что сезон пока строится на танцах, а не на переходах. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n\n✨ \u003cb\u003eMotion design\u003c/b\u003e\n• 🆕 \u003cb\u003eAE Beta 27.1: плавнее управление слоями.\u003c/b\u003e С билда 27.1.0.028 переписаны отрисовка и расчёт хэндлов: захват, перемещение и выравнивание слоёв. Отзывы тестеров разные: на Mac Studio заметно быстрее, на Windows разницы не почувствовали. \u003ca href=\"https://community.adobe.com/announcements-532/smoother-layer-control-interaction-in-after-effects-1653984\"\u003eисточник\u003c/a\u003e\n• Motion Mondays за 23.11 ещё не вышел. Завтра School of Motion запускает курс Figma Design for Motion, Black Friday у них 27.11–02.12. \u003ca href=\"https://schoolofmotion.com/blog/black-friday-2026\"\u003eисточник\u003c/a\u003e\n\n🎬 \u003cb\u003eКино, клипы, реклама\u003c/b\u003e\n• 🆕 \u003cb\u003eUK MVA 2026.\u003c/b\u003e По Dazed (17.11), клип Rosalía «Berghain» взял Best Pop Video (International) и Best Styling (стилист Jose Carayol). В лидерах по номинациям был Charli xcx (9). Это хороший список референсов для клипового монтажа. \u003ca href=\"https://www.dazeddigital.com/music/article/71372/1/the-uk-music-video-award-winners-are-here\"\u003eисточник\u003c/a\u003e\n• 📈 \u003cb\u003eCoca-Cola AI, 3-й год.\u003c/b\u003e Andrew Tindall (System1) в колонке для The Drum описал неформальный тест нового AI-ролика на 300 зрителях: 5.7★. Официальной оценки System1 за 2026 год пока нет. \u003ca href=\"https://www.thedrum.com/opinion/coca-cola-wouldn-t-make-a-third-ai-christmas-ad-if-online-backlash-mattered-enough\"\u003eисточник\u003c/a\u003e\n• Финального рождественского рейтинга System1 пока нет. В ранней версии лидируют Morrisons и Sainsbury\u0027s (5.9★).\n\n🤖 \u003cb\u003eAI и софт\u003c/b\u003e\n• 🆕 \u003cb\u003eLuma Ray3.2: HDR и ключевые кадры.\u003c/b\u003e Нативный 16-бит HDR с экспортом в EXR и ключевые кадры внутри клипа (16 по анонсу, до 64 по справке). Ограничения: HDR только в 720p/1080p, стоит в 2–3 раза дороже. Такие генерации можно отдавать на грейд, а не только в соцсети. \u003ca href=\"https://lumalabs.ai/news/introducing-ray-3-2\"\u003eисточник\u003c/a\u003e\n• 🆕 \u003cb\u003ePremiere Beta 27.1.\u003c/b\u003e По неофициальному блогу: цветовые метки теперь задаются для всей дорожки, обновлены Bevel и Bevel \u0026amp; Emboss (билд 27.1.0.38). Paper Edit официально до сих пор не подтверждён. \u003ca href=\"https://vk.ru/@-14495031-adobe-premiere-2027-v271-beta\"\u003eисточник\u003c/a\u003e\n• Новых моделей от Kling, Runway и Pika и новых версий Resolve и CapCut за сутки не найдено.\n\n🧪 \u003cb\u003eПопробуй сегодня\u003c/b\u003e\nКонтраст-формат «While they\u0027re out partying btw» в CapCut или Premiere. Сними два плана: «они» (огни, вечеринка, можно сток) и «я» (работа за таймлайном, тот же ракурс). Склейку поставь точно на сильную долю трека. Первый план грейди тёплым и насыщенным, второй холодным и спокойным. Сверху добавь одну строку текста шрифтом без засечек, с появлением по словам (Text Animation → Typewriter, 2 кадра на слово). Сохрани это как шаблон с заменяемыми клипами и подписью: так под нишу каждого клиента будут меняться только «они» и «я».\n\n📚 \u003cb\u003eАгент узнал\u003c/b\u003e\nAI-генераторы начинают целиться в постпродакшн-пайплайн, а не только в соцсети: 16-бит HDR, EXR и ключевые кадры внутри клипа у Luma Ray3.2. В TikTok рождественский сезон пока строится на танцах, а не на переходах.\n"
+                    },
                     {
                         "date":  "2026-11-21",
                         "preview":  "«Загрузка в процентах» в TikTok превратилась в целое семейство форматов, а в ленту заходят первые рождестве…",
