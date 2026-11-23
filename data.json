@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-11-22",
+    "updated":  "2026-11-23",
     "trends":  [
                    {
                        "name":  "Микро-истории \u003c 7 сек",
@@ -87,19 +87,19 @@
                        "dirKey":  "short",
                        "status":  "🔥",
                        "first":  "2026-11-18",
-                       "last":  "2026-11-22",
-                       "count":  5,
-                       "note":  "Virlo 29.10: на пике, 52 автора/нед (было 69); ремикс Diana Ross; 20.11 — Virlo: Peaking, 613 роликов с 23.08; 21.11 — 619; 22.11 — 624 (first seen 27.08)"
+                       "last":  "2026-11-23",
+                       "count":  6,
+                       "note":  "23.11 — Peaking, 625; Virlo 29.10: на пике, 52 автора/нед (было 69); ремикс Diana Ross; 20.11 — Virlo: Peaking, 613 роликов с 23.08; 21.11 — 619; 22.11 — 624 (first seen 27.08)"
                    },
                    {
                        "name":  "Семейство «loading»-переходов (makeup loading %, 0→100 Loading Transformation, Halloween Costume Loading Reveal)",
                        "dir":  "Short-form",
                        "dirKey":  "short",
-                       "status":  "🔥",
+                       "status":  "📉",
                        "first":  "2026-11-20",
-                       "last":  "2026-11-22",
-                       "count":  3,
-                       "note":  "Virlo 20.11: makeup loading Peaking, с 22.09, 659; 21.11 — 664; 22.11 — 669"
+                       "last":  "2026-11-23",
+                       "count":  4,
+                       "note":  "23.11 — Virlo: Fading, 671; Virlo 20.11: makeup loading Peaking, с 22.09, 659; 21.11 — 664; 22.11 — 669"
                    },
                    {
                        "name":  "«My Moon My Man» couple montage",
@@ -107,9 +107,9 @@
                        "dirKey":  "short",
                        "status":  "📈",
                        "first":  "2026-11-20",
-                       "last":  "2026-11-22",
-                       "count":  3,
-                       "note":  "Virlo: Rising, first seen 26.10; 21.11 — 1 290; 22.11 — 1 360 роликов / 1 336 авторов (№2 месяца)"
+                       "last":  "2026-11-23",
+                       "count":  4,
+                       "note":  "23.11 — 1 408 / 1 382, Rising; Virlo: Rising, first seen 26.10; 21.11 — 1 290; 22.11 — 1 360 роликов / 1 336 авторов (№2 месяца)"
                    },
                    {
                        "name":  "Рождественский контент в TikTok (танцы «Last Christmas X Phat», «How Christmas Dances Will Look This Year»)",
@@ -117,29 +117,29 @@
                        "dirKey":  "short",
                        "status":  "📈",
                        "first":  "2026-11-21",
-                       "last":  "2026-11-22",
-                       "count":  2,
-                       "note":  "Virlo 21.11: без стадии/цифр; 22.11 — Mariah Carey «It\u0027s Time» из списка пропал, добавились рождественские танцы"
+                       "last":  "2026-11-23",
+                       "count":  3,
+                       "note":  "23.11 — те же 2 танца, без цифр; Virlo 21.11: без стадии/цифр; 22.11 — Mariah Carey «It\u0027s Time» из списка пропал, добавились рождественские танцы"
                    },
                    {
                        "name":  "«While they\u0027re out partying btw» (контраст «они тусуются — я…»)",
                        "dir":  "Short-form",
                        "dirKey":  "short",
-                       "status":  "🆕",
+                       "status":  "📉",
                        "first":  "2026-11-22",
-                       "last":  "2026-11-22",
-                       "count":  1,
-                       "note":  "Virlo 22.11: Peaking, first seen 11.10, 1 087 роликов / 1 067 авторов"
+                       "last":  "2026-11-23",
+                       "count":  2,
+                       "note":  "23.11 — Fading, 1 088; Virlo 22.11: Peaking, first seen 11.10, 1 087 роликов / 1 067 авторов"
                    },
                    {
                        "name":  "«He wanna pay full price» (звук из SNL)",
                        "dir":  "Short-form",
                        "dirKey":  "short",
-                       "status":  "🆕",
+                       "status":  "📈",
                        "first":  "2026-11-22",
-                       "last":  "2026-11-22",
-                       "count":  1,
-                       "note":  "Virlo 22.11: Fresh, first seen 08.11, 592 ролика"
+                       "last":  "2026-11-23",
+                       "count":  2,
+                       "note":  "23.11 — Fresh, 603 / 599; Virlo 22.11: Fresh, first seen 08.11, 592 ролика"
                    },
                    {
                        "name":  "Переход-смена образа под «You Rock My World» (Michael Jackson)",
@@ -277,9 +277,9 @@
                        "dirKey":  "motion",
                        "status":  "🔥",
                        "first":  "2026-11-10",
-                       "last":  "2026-11-19",
-                       "count":  6,
-                       "note":  "19.11 — System1: 2 ролика Aardman в топ-8 с 5.9★; The Drum 09.11: праздничный сезон «dominated by handcrafted animation». Videobolt, Designity; 13.11 — праздничная реклама: Prada рисованная анимация, Barbour × Aardman стоп-моушн, JD «сырая» съёмка; 18.11 — Prada карандаш по бумаге вместо CG, Dunkin\u0027 рисованная анимация (Creative Bloq)"
+                       "last":  "2026-11-23",
+                       "count":  7,
+                       "note":  "23.11 — Em Cooper: фильм Porsche «The Long Way to \"I Do\"» маслом покадрово (Tonic DNA, B\u0026T/Motionographer); 19.11 — System1: 2 ролика Aardman в топ-8 с 5.9★; The Drum 09.11: праздничный сезон «dominated by handcrafted animation». Videobolt, Designity; 13.11 — праздничная реклама: Prada рисованная анимация, Barbour × Aardman стоп-моушн, JD «сырая» съёмка; 18.11 — Prada карандаш по бумаге вместо CG, Dunkin\u0027 рисованная анимация (Creative Bloq)"
                    },
                    {
                        "name":  "3D-текст с материалами в AE (Substance по граням, слои как текстуры, Contour Paint)",
@@ -387,9 +387,9 @@
                        "dirKey":  "cinema",
                        "status":  "📈",
                        "first":  "2026-11-18",
-                       "last":  "2026-11-19",
-                       "count":  2,
-                       "note":  "19.11 — Barbour × Wallace \u0026 Gromit тоже 5.9★; «Saving Tasting Time», первый рождественский ролик Thatchers; рейтинг System1 на 12.11 предварительный"
+                       "last":  "2026-11-23",
+                       "count":  3,
+                       "note":  "23.11 — Fortnum \u0026 Mason × Aardman «Masters of Merry» (AWN), The Warehouse NZ: всё руками, 4 ч съёмки на 1 с; 19.11 — Barbour × Wallace \u0026 Gromit тоже 5.9★; «Saving Tasting Time», первый рождественский ролик Thatchers; рейтинг System1 на 12.11 предварительный"
                    },
                    {
                        "name":  "Повторяющиеся персонажи бренда как главный драйвер эффективности",
@@ -435,11 +435,11 @@
                        "name":  "Длинный хиро-ролик + модульные нарезки под соцсети",
                        "dir":  "Кино/реклама",
                        "dirKey":  "cinema",
-                       "status":  "🆕",
+                       "status":  "📈",
                        "first":  "2026-11-13",
-                       "last":  "2026-11-13",
-                       "count":  1,
-                       "note":  "Waitrose 6 мин, Debenhams 4; Asda 4×30 с + social edit; Sports Direct 60 с + 5×10 с"
+                       "last":  "2026-11-23",
+                       "count":  2,
+                       "note":  "23.11 — Tesco 3-мин «cinematic» фильм (Marketing Week); Waitrose 6 мин, Debenhams 4; Asda 4×30 с + social edit; Sports Direct 60 с + 5×10 с"
                    },
                    {
                        "name":  "Грейдинг внутри Premiere (Color Mode GA)",
@@ -477,9 +477,9 @@
                        "dirKey":  "ai",
                        "status":  "📈",
                        "first":  "2026-11-07",
-                       "last":  "2026-11-18",
-                       "count":  3,
-                       "note":  "Kling 4.0 — 15.10; Seedance 2.5 в CapCut — 31.07 (до 50 референсов); Kling 4.0 в Runway API с 23.10, 4.0 Flash 720p — 05.11 (блоги)"
+                       "last":  "2026-11-23",
+                       "count":  4,
+                       "note":  "23.11 — скидки на Kling 4.0 у Kling и Runway до 30.11; Kling 4.0 — 15.10; Seedance 2.5 в CapCut — 31.07 (до 50 референсов); Kling 4.0 в Runway API с 23.10, 4.0 Flash 720p — 05.11 (блоги)"
                    },
                    {
                        "name":  "Runway как агрегатор сторонних моделей",
@@ -572,6 +572,16 @@
                        "note":  "APK-тирдаун androidsage 04.11 + пакетная обработка, маркеры ревью; не релиз"
                    },
                    {
+                       "name":  "Kandinsky 6.0 Video (Сбер): видео с синхронным звуком до 5 с",
+                       "dir":  "AI/софт",
+                       "dirKey":  "ai",
+                       "status":  "🆕",
+                       "first":  "2026-11-23",
+                       "last":  "2026-11-23",
+                       "count":  1,
+                       "note":  "3dnews; препринт arXiv 04.10.2026 — не свежий, в базе не было"
+                   },
+                   {
                        "name":  "Проверка AI-происхождения контента",
                        "dir":  "AI/софт",
                        "dirKey":  "ai",
@@ -607,17 +617,18 @@
                      "2026-11-20: Трекинговая 3D-графика и библиотеки шаблонов встраиваются прямо в монтажки (FCP + MotionVFX), причём как бонус подписки, а не разовой покупки. В TikTok живут «семейства» форматов (смена образа: Upside Down, Fan, загрузка в процентах) по 2–3 месяца — выгоднее делать гибкий шаблон под формат, чем под отдельный звук. Колористы параллельно отходят от шаблонного «film look» к сдержанному грейду.",
                      "2026-11-21: Удачный приём TikTok отрывается от исходного повода («загрузка» → макияж, Хэллоуин, «0→100»), а с конца ноября лента переключается на рождественские треки — выгоднее сезонный шаблон с переменными элементами. Мажорные годовые релизы софта (AE 2027 / C4D 2027) ломают межпрограммные связки — версии фиксировать на время проекта.",
                      "2026-11-22: AI-генераторы начинают целиться в постпродакшн-пайплайн, а не только в соцсети (Luma Ray3.2: 16-бит HDR, EXR, ключевые кадры) — генерацию можно грейдить вместе с живым материалом. В TikTok рождественский сезон пока стартует с танцев, а не с переходов; рядом живут контраст-форматы с подписью («While they\u0027re out partying»).",
+                     "2026-11-23: Форматы TikTok сползают из Peaking в Fading за сутки (loading, «While they\u0027re out partying») — реагировать надо в первую неделю после стадии Fresh. Ручная живопись/стоп-моушн в рекламе вышли за пределы ритейла: авто (Porsche, Em Cooper) и fashion (Prada, Levi\u0027s).",
                      "Заметка о поиске: по short-form и рекламе выдача забита вендорскими SEO-блогами без свежих дат; надёжнее — newsroom CapCut, RedShark, Newsshooter, No Film School, Digital Production, AWN, School of Motion (Motion Mondays открывать напрямую по URL вида /blog/motion-mondays-\u003cмесяц\u003e-\u003cдень\u003e-2026), blog.google, помесячный трекер virlo.ai/trends/ГГГГ-ММ (стадии и даты трендов TikTok/IG). The Drum и Creative Bloq через WebFetch возвращают пустую страницу — брать факты из сниппетов поиска с оговоркой. По MAX/крупным событиям лучше сразу mode \"extended\"."
                  ],
     "events":  [
                    "Adobe MAX 2026 прошёл 10–12.11. Следить: выход Generative Media Tool/аудио-инструментов из беты, страницы What\u0027s New Premiere/AE; локальный MCP для CC — начало 2027.",
                    "Apple: FCP с MotionVFX вышел 17.11 (только Creator Studio); разовая покупка FCP ($299.99) новинок не получает — следить, будут ли её обновлять.",
-                   "School of Motion: Figma Design for Motion — 23.11; Motion Mondays 23.11 проверить; Black Friday 27.11–02.12 (−25% годовой All-Access).",
+                   "School of Motion: Figma Design for Motion стартовал 23.11; Motion Mondays 23.11 на 23.11 ещё 404 — проверить 24.11 и 30.11; Black Friday 27.11–02.12 (−25% годовой All-Access).",
                    "Resolve: актуальная версия 21.2 (04.11).",
-                   "Motion Mondays 23.11 — открыть напрямую по URL; UK MVA 2026 прошли 04.11 (Video of the Year не найден).",
                    "Adobe: Premiere Beta 27.1 (Paper Edit — слух с форума); Cineware AE 2027 не работает с C4D 2027 — следить за фиксом.",
                    "TikTok: начался рождественский сезон звуков/переходов — следить в virlo.ai/trends/2026-11 и 2026-12.",
                    "CapCut World London — ноябрь 2026 (точная дата не найдена). CapCut 20.0: только APK-тирдаун (04.11).",
+                   "30.11.2026: конец скидок на Kling 4.0 (Kling, Runway) и перевод legacy-планов Runway.",
                    "Runway: Gen-4.5 остаётся флагманом; хостит сторонние модели (Kling, Seedance, Wan, Veo); legacy Unlimited → Max, старые планы без изменений до 30.11.2026.",
                    "Google: видео-линейка на Gemini Omni (1.2 Flash GA 05.11); Veo 3.1 Preview в Gemini API закрыт 22.10.",
                    "Sora: веб/приложение закрыты 26.04.2026 (по сторонним источникам) — не считать активным инструментом.",
@@ -626,6 +637,11 @@
                    "Праздничный рекламный сезон 2026: John Lewis (03.11, live-action), Coca-Cola AI (3-й год). Dior — критика за AI (дата не подтверждена). Следить за реакцией."
                ],
     "reports":  [
+                    {
+                        "date":  "2026-11-23",
+                        "preview":  "В TikTok за сутки сменилась волна: «loading» и «While they\u0027re out partying» перешли в стадию Fading, а «He …",
+                        "html":  "🎬 \u003cb\u003eТренды монтажа — 23.11.2026\u003c/b\u003e\n\n📊 \u003cb\u003eИтоги недели (17–23.11)\u003c/b\u003e\n• 📈 Выросли: «My Moon My Man» couple montage (с 1 290 до 1 408 роликов, Rising), рождественские танцы в TikTok, ручная анимация в рекламе (Aardman, Prada, Dunkin\u0027, теперь ещё и Porsche), повторяющиеся персонажи брендов в тестах System1.\n• 🔥 Держатся на пике: Upside Down transition, AI-ассистенты в монтажках (AE 27.0, Resolve 21.2), FCP с MotionVFX.\n• 📉 Угасают: makeup loading transition и «While they\u0027re out partying btw». Virlo ещё вчера ставил им Peaking, сегодня у обоих Fading. Короткие AI-ролики брендов чаще ругают, чем хвалят.\n\n⚡ \u003cb\u003eГлавное за сегодня\u003c/b\u003e\n• В TikTok за сутки сменилась волна: «loading» и «While they\u0027re out partying» перешли в стадию Fading, а «He wanna pay full price» вырос до 603 роликов.\n• Em Cooper написала маслом, кадр за кадром, фильм Porsche «The Long Way to \"I Do\"». Ручная анимация дошла до автомобильной рекламы.\n• Новых видеомоделей и релизов софта за сутки не найдено. Motion Mondays за 23.11 пока не вышел.\n\n📱 \u003cb\u003eShort-form\u003c/b\u003e\n• 📉 \u003cb\u003eLoading и «While they\u0027re out partying».\u003c/b\u003e По Virlo (обновлено 23.11) у makeup loading transition стадия Fading (671 ролик), у «While they\u0027re out partying btw» тоже Fading (1 088). Если шаблон под них ещё не сделан, начинать уже поздно. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n• 📈 \u003cb\u003e«He wanna pay full price» (SNL).\u003c/b\u003e Стадия Fresh, 603 ролика (вчера было 592). Сейчас это единственный свежий звук в топ-10 месяца. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n• 🔥 Upside Down transition всё ещё Peaking (625 роликов). 📈 «My Moon My Man» стал №2 месяца: 1 408 роликов. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n• 📈 \u003cb\u003eРождество.\u003c/b\u003e В списке Virlo по-прежнему «Last Christmas X Phat Winter Dance» и «How Christmas Dances Will Look This Year», цифр по ним пока нет. Сезонных переходов в топе нет. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n\n✨ \u003cb\u003eMotion design\u003c/b\u003e\n• 🔥 \u003cb\u003eЖивопись маслом вместо CG.\u003c/b\u003e Em Cooper вручную написала каждый кадр фильма Porsche про пару, которая восстанавливает 912-й. Сцены перетекают одна в другую без склеек. Продакшн Tonic DNA, агентства adam\u0026amp;eve\\TBWA и Lola USA. Это пример для моушн-переходов «через мазок» вместо обычных вайпов. \u003ca href=\"https://www.bandt.com.au/porsche-trades-horsepower-for-heart-in-hand-painted-the-long-way-to-i-do-film/\"\u003eисточник\u003c/a\u003e\n• Motion Mondays от 23.11 пока не опубликован (страница отдаёт 404). Сегодня у School of Motion стартует курс Figma Design for Motion, Black Friday у них с 27.11. \u003ca href=\"https://schoolofmotion.com/blog/black-friday-2026\"\u003eисточник\u003c/a\u003e\n\n🎬 \u003cb\u003eКино, клипы, реклама\u003c/b\u003e\n• 🔥 \u003cb\u003eРемесло в праздничной рекламе.\u003c/b\u003e Fortnum \u0026amp; Mason сняли с Aardman 45-секундный ролик «Masters of Merry» (агентство Otherway). Новозеландский The Warehouse сделал всех персонажей и декорации руками: 4 часа съёмки на секунду анимации. \u003ca href=\"https://www.awn.com/news/fortnum-mason-tap-aardman-masters-merry-christmas-campaign\"\u003eисточник\u003c/a\u003e · \u003ca href=\"https://www.bandt.com.au/christmas-crackers-bt-rounds-up-2026s-best-christmas-ads/\"\u003eисточник\u003c/a\u003e\n• 📈 \u003cb\u003eДлинный «кинематографичный» хиро-ролик.\u003c/b\u003e Tesco выпустил трёхминутный фильм с Anna Maxwell Martin и Roisin Conaty. Это ещё один пример длинного хиро-ролика рядом с Waitrose и Debenhams. \u003ca href=\"https://marketingweek.com/tesco-cinematic-christmas-advert\"\u003eисточник\u003c/a\u003e\n• Финального рейтинга System1 всё ещё нет: в открытом доступе только ранний список от 12.11 (лидируют Morrisons и Sainsbury\u0027s с 5.9★). \u003ca href=\"https://ppc.land/supermarkets-take-7-of-top-12-places-in-system1s-early-christmas-ad-rankings/\"\u003eисточник\u003c/a\u003e\n\n🤖 \u003cb\u003eAI и софт\u003c/b\u003e\n• 🆕 \u003cb\u003eKandinsky 6.0 Video (Сбер).\u003c/b\u003e Генерирует видео сразу с синхронным звуком, но пока только до 5 секунд. Препринт вышел ещё 04.10, в базе модели не было. Она интересна как российская альтернатива для коротких вставок со звуком. \u003ca href=\"https://3dnews.ru/1149527/sber-vipustil-kandinsky-60-video-iimodel-dlya-generatsii-video-s-sinhronnim-zvukom\"\u003eисточник\u003c/a\u003e\n• Kling 4.0 продаётся со скидкой у Kling и Runway до 30.11. В тот же день у Runway заканчивается перевод старых Unlimited-планов, поэтому подписки на этой неделе стоит пересмотреть. Новых моделей, а также новых версий Resolve (актуальна 21.2), CapCut и Premiere за сутки нет.\n\n🧪 \u003cb\u003eПопробуй сегодня\u003c/b\u003e\nПереход «через мазок» в духе Em Cooper, в After Effects. Возьми два плана по 3–4 секунды. На каждый повесь Posterize Time с частотой 8–12 к/с и эффект Contour Paint из AE 27.0, а сверху наложи текстуру холста в режиме Overlay. Для живого «дрожания» мазка добавь Turbulent Displace с небольшим Amount и экспрешеном на Evolution: time*400. Переход сделай через Gradient Wipe: в качестве карты используй прекомп с той же текстурой холста, Transition Softness 30–50%. Получится, что второй кадр «проступает» сквозь мазки первого. Сохрани это как прекомп, чтобы переиспользовать в праздничных роликах клиентов.\n\n📚 \u003cb\u003eАгент узнал\u003c/b\u003e\nФорматы TikTok теперь могут сползти из Peaking в Fading за сутки («loading», «While they\u0027re out partying»), так что окно на реакцию — не больше недели после стадии Fresh. Ручная живопись и стоп-моушн в рекламе вышли за пределы ритейла: теперь их выбирают автомобильные бренды и fashion-марки.\n"
+                    },
                     {
                         "date":  "2026-11-22",
                         "preview":  "В TikTok на пике «While they\u0027re out partying btw», а в ленте набирает обороты свежий мем «He wanna pay full…",
