@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-11-24",
+    "updated":  "2026-11-25",
     "trends":  [
                    {
                        "name":  "Микро-истории \u003c 7 сек",
@@ -87,9 +87,9 @@
                        "dirKey":  "short",
                        "status":  "📉",
                        "first":  "2026-11-18",
-                       "last":  "2026-11-24",
-                       "count":  7,
-                       "note":  "24.11 — Virlo: Fading, 628 / 615 (first seen 27.08) — волна закрылась за ~3 мес; 23.11 — Peaking, 625; Virlo 29.10: на пике, 52 автора/нед (было 69); ремикс Diana Ross; 20.11 — Virlo: Peaking, 613 роликов с 23.08; 21.11 — 619; 22.11 — 624 (first seen 27.08)"
+                       "last":  "2026-11-25",
+                       "count":  8,
+                       "note":  "25.11 — месячная таблица снова Peaking, 631 / 618 (стадии Virlo скачут, считать затухающим); 24.11 — Virlo: Fading, 628 / 615 (first seen 27.08) — волна закрылась за ~3 мес; 23.11 — Peaking, 625; Virlo 29.10: на пике, 52 автора/нед (было 69); ремикс Diana Ross; 20.11 — Virlo: Peaking, 613 роликов с 23.08; 21.11 — 619; 22.11 — 624 (first seen 27.08)"
                    },
                    {
                        "name":  "Семейство «loading»-переходов (makeup loading %, 0→100 Loading Transformation, Halloween Costume Loading Reveal)",
@@ -105,11 +105,11 @@
                        "name":  "«My Moon My Man» couple montage",
                        "dir":  "Short-form",
                        "dirKey":  "short",
-                       "status":  "🔥",
+                       "status":  "📉",
                        "first":  "2026-11-20",
-                       "last":  "2026-11-24",
-                       "count":  5,
-                       "note":  "24.11 — Peaking, 1 521 / 1 485; 23.11 — 1 408 / 1 382, Rising; Virlo: Rising, first seen 26.10; 21.11 — 1 290; 22.11 — 1 360 роликов / 1 336 авторов (№2 месяца)"
+                       "last":  "2026-11-25",
+                       "count":  6,
+                       "note":  "25.11 — Fading, 1 971 / 1 931; неделя 136 vs 608 (−78%); жизнь ~1 мес; 24.11 — Peaking, 1 521 / 1 485; 23.11 — 1 408 / 1 382, Rising; Virlo: Rising, first seen 26.10; 21.11 — 1 290; 22.11 — 1 360 роликов / 1 336 авторов (№2 месяца)"
                    },
                    {
                        "name":  "Рождественский контент в TikTok (танцы «Last Christmas X Phat», «How Christmas Dances Will Look This Year»)",
@@ -117,9 +117,9 @@
                        "dirKey":  "short",
                        "status":  "📈",
                        "first":  "2026-11-21",
-                       "last":  "2026-11-24",
-                       "count":  4,
-                       "note":  "24.11 — без изменений, без цифр; 23.11 — те же 2 танца, без цифр; Virlo 21.11: без стадии/цифр; 22.11 — Mariah Carey «It\u0027s Time» из списка пропал, добавились рождественские танцы"
+                       "last":  "2026-11-25",
+                       "count":  5,
+                       "note":  "25.11 — в топ-8 недели рождественских форматов нет, только ссылки без цифр; 24.11 — без изменений, без цифр; 23.11 — те же 2 танца, без цифр; Virlo 21.11: без стадии/цифр; 22.11 — Mariah Carey «It\u0027s Time» из списка пропал, добавились рождественские танцы"
                    },
                    {
                        "name":  "«While they\u0027re out partying btw» (контраст «они тусуются — я…»)",
@@ -137,19 +137,29 @@
                        "dirKey":  "short",
                        "status":  "📈",
                        "first":  "2026-11-22",
-                       "last":  "2026-11-24",
-                       "count":  3,
-                       "note":  "24.11 — Fresh, 647 / 643; 23.11 — Fresh, 603 / 599; Virlo 22.11: Fresh, first seen 08.11, 592 ролика"
+                       "last":  "2026-11-25",
+                       "count":  4,
+                       "note":  "25.11 — Fresh, 674; «In this town everybody goes out partying except me» — Fresh, 572, first seen 13.11; 24.11 — Fresh, 647 / 643; 23.11 — Fresh, 603 / 599; Virlo 22.11: Fresh, first seen 08.11, 592 ролика"
                    },
                    {
-                       "name":  "Новые форматы недели: «I wish for straight teeth Willow», «Boom Clap confetti pop»",
+                       "name":  "Новые форматы недели: «I wish for straight teeth Willow», «Boom Clap confetti pop», «We felt the mog across the gym», «POV: you\u0027re the villain but…»",
                        "dir":  "Short-form",
                        "dirKey":  "short",
                        "status":  "🆕",
                        "first":  "2026-11-24",
-                       "last":  "2026-11-24",
+                       "last":  "2026-11-25",
+                       "count":  2,
+                       "note":  "25.11 — Willow 68 (было 2), mog 45 (было 8), villain 27, Boom Clap 48; «Shoulder carry mirror selfie» Peaking, 588 (first seen 18.09); Virlo weekly 24.11: Willow 67 постов (неделей раньше 1), Boom Clap 34"
+                   },
+                   {
+                       "name":  "Instagram Effect Builder (AI-эффекты для Stories, веб)",
+                       "dir":  "Short-form",
+                       "dirKey":  "short",
+                       "status":  "🆕",
+                       "first":  "2026-11-25",
+                       "last":  "2026-11-25",
                        "count":  1,
-                       "note":  "Virlo weekly 24.11: Willow 67 постов (неделей раньше 1), Boom Clap 34 — самый быстрорастущий"
+                       "note":  "С 09.11, США 18+, бесплатно (stackinfluence 17.11)"
                    },
                    {
                        "name":  "Переход-смена образа под «You Rock My World» (Michael Jackson)",
@@ -227,9 +237,9 @@
                        "dirKey":  "motion",
                        "status":  "📈",
                        "first":  "2026-11-07",
-                       "last":  "2026-11-21",
-                       "count":  7,
-                       "note":  "Вендорские обзоры 2026; №1 в списках. Контрсигнал advids: в UI-видео доля упала (28/60 в Q1 → 14/40 апр–авг). 17.11 — сдвиг к «осмысленному» движению вместо хаоса; 21.11 — fueler (прогноз 2027): простое движение дешевеет, ценность — концепция/тайминг/полировка"
+                       "last":  "2026-11-25",
+                       "count":  8,
+                       "note":  "25.11 — Lovart 2027: айдентика проектируется сразу как моушн-система (вендорский блог); Вендорские обзоры 2026; №1 в списках. Контрсигнал advids: в UI-видео доля упала (28/60 в Q1 → 14/40 апр–авг). 17.11 — сдвиг к «осмысленному» движению вместо хаоса; 21.11 — fueler (прогноз 2027): простое движение дешевеет, ценность — концепция/тайминг/полировка"
                    },
                    {
                        "name":  "Gaussian splats в 3D-пакетах (Blender 5.3: импорт PLY/SPZ/glTF, EEVEE/Cycles)",
@@ -290,6 +300,16 @@
                        "last":  "2026-11-12",
                        "count":  2,
                        "note":  "Cavalry 2.7 (16.04.2026); SoM 09.11: Cavalry и Autograph «went free»"
+                   },
+                   {
+                       "name":  "Связка Autograph ↔ C4D (Maxon 2027: копирование анимации/камер/света; скаттер в C4D; Maxon Noise для Universe)",
+                       "dir":  "Motion",
+                       "dirKey":  "motion",
+                       "status":  "🆕",
+                       "first":  "2026-11-25",
+                       "last":  "2026-11-25",
+                       "count":  1,
+                       "note":  "RedShark 19.10 — релиз октябрьский, в базе не было"
                    },
                    {
                        "name":  "Тактильный хендмейд (зерно, бумага, рваные края, низкий fps)",
@@ -417,9 +437,9 @@
                        "dirKey":  "cinema",
                        "status":  "📈",
                        "first":  "2026-11-19",
-                       "last":  "2026-11-21",
-                       "count":  3,
-                       "note":  "21.11 — ppc.land: Morrisons и Sainsbury\u0027s делят 1-е (5.9★, Spike 1.68), супермаркеты 7/12, John Lewis 5.6★; 20.11 — Aldi: 7-й подряд ролик с 5+★; System1 12.11: топ-4 — супермаркеты (Morrisons, Sainsbury\u0027s, M\u0026S, Aldi), 8 роликов 5.9★; Aldi Kevin 5.9★ 4-й раз за 5 лет (17.11)"
+                       "last":  "2026-11-25",
+                       "count":  4,
+                       "note":  "25.11 — John Lewis «Gloria and Pickles» 5.6★ — лучший с 2019, Kantar: мало эмоций; финала System1 нет; 21.11 — ppc.land: Morrisons и Sainsbury\u0027s делят 1-е (5.9★, Spike 1.68), супермаркеты 7/12, John Lewis 5.6★; 20.11 — Aldi: 7-й подряд ролик с 5+★; System1 12.11: топ-4 — супермаркеты (Morrisons, Sainsbury\u0027s, M\u0026S, Aldi), 8 роликов 5.9★; Aldi Kevin 5.9★ 4-й раз за 5 лет (17.11)"
                    },
                    {
                        "name":  "Приём «невидимого персонажа» (Disney «The Invisible Horse»)",
@@ -452,6 +472,16 @@
                        "note":  "SoM 02.11: сходство с работами Cache Bunny и Ari Fararooy 2019; ответ Robert Gallardo"
                    },
                    {
+                       "name":  "Монтаж диалогового кино (Alan Baumgarten, «The Social Reckoning», MPA 06.11)",
+                       "dir":  "Кино/реклама",
+                       "dirKey":  "cinema",
+                       "status":  "🆕",
+                       "first":  "2026-11-25",
+                       "last":  "2026-11-25",
+                       "count":  1,
+                       "note":  "Интервью «Making the Argument Sing»; детали не прочитаны"
+                   },
+                   {
                        "name":  "Сдержанный/нейтральный грейд, критика шаблонного «film look»",
                        "dir":  "Кино/реклама",
                        "dirKey":  "cinema",
@@ -480,6 +510,16 @@
                        "last":  "2026-11-21",
                        "count":  3,
                        "note":  "Анонс NAB 2026, GA на MAX 10.11.2026; What\u0027s new 27.0: «от монтажа к цвету без разрыва»; PetaPixel 10.11"
+                   },
+                   {
+                       "name":  "Adobe v27 только на Apple silicon (Premiere/AE/AME/Audition); Windows 10 блок с v28",
+                       "dir":  "AI/софт",
+                       "dirKey":  "ai",
+                       "status":  "🆕",
+                       "first":  "2026-11-25",
+                       "last":  "2026-11-25",
+                       "count":  1,
+                       "note":  "Уведомление Adobe Community 27.07.2026; Intel-маки остаются на 26.x с патчами безопасности"
                    },
                    {
                        "name":  "Premiere Beta 27.1 (Paper Edit — слух; цвет. метки дорожек, обновлённые Bevel)",
@@ -669,6 +709,7 @@
                      "2026-11-22: AI-генераторы начинают целиться в постпродакшн-пайплайн, а не только в соцсети (Luma Ray3.2: 16-бит HDR, EXR, ключевые кадры) — генерацию можно грейдить вместе с живым материалом. В TikTok рождественский сезон пока стартует с танцев, а не с переходов; рядом живут контраст-форматы с подписью («While they\u0027re out partying»).",
                      "2026-11-23: Форматы TikTok сползают из Peaking в Fading за сутки (loading, «While they\u0027re out partying») — реагировать надо в первую неделю после стадии Fresh. Ручная живопись/стоп-моушн в рекламе вышли за пределы ритейла: авто (Porsche, Em Cooper) и fashion (Prada, Levi\u0027s).",
                      "2026-11-24: Семейство переходов «смены образа» прожило ~3 месяца (Upside Down: 27.08 → Fading 24.11) — подтверждён типичный срок жизни формата. 3D-пакеты всё чаще стартуют с захвата реальности или AI-болванки, а не с моделинга с нуля (Gaussian splats в Blender 5.3, HY 3D в C4D). Праздничные хиро-фильмы делают звёздные режиссёры кино (Gracey, Wilson) — реклама и кино окончательно сливаются по продакшну.",
+                     "2026-11-25: Форматы на основе звука/монтажа под трек живут ~1 месяц и падают с пика за сутки («My Moon My Man»: 26.10 → Peaking 24.11 → Fading 25.11), визуальные семейства переходов — ~3 месяца. Шаблон под звук выпускать в первые 1–2 недели после стадии Fresh. Смена поколения железа (Adobe v27 только Apple silicon) — ещё одна причина фиксировать версии софта на проект и проверять совместимость с клиентом.",
                      "Заметка о поиске: недельная страница Virlo (trending-on-tiktok-this-week) в начале недели даёт частичные данные — проценты падения в понедельник/вторник не показательны.",
                      "Заметка о поиске: по short-form и рекламе выдача забита вендорскими SEO-блогами без свежих дат; надёжнее — newsroom CapCut, RedShark, Newsshooter, No Film School, Digital Production, AWN, School of Motion (Motion Mondays открывать напрямую по URL вида /blog/motion-mondays-\u003cмесяц\u003e-\u003cдень\u003e-2026), blog.google, помесячный трекер virlo.ai/trends/ГГГГ-ММ (стадии и даты трендов TikTok/IG). The Drum и Creative Bloq через WebFetch возвращают пустую страницу — брать факты из сниппетов поиска с оговоркой. По MAX/крупным событиям лучше сразу mode \"extended\"."
                  ],
@@ -678,7 +719,7 @@
                    "School of Motion: Figma Design for Motion вышел 23.11; следующий Motion Mondays — 30.11 (URL /blog/motion-mondays-november-30-2026); Black Friday 27.11–02.12 (−25% годовой All-Access); All Flows 2027 — в мае.",
                    "Resolve: актуальная версия 21.2 (04.11). Blender: 5.3 (10.11).",
                    "Maxon: AI-генерация 3D-болванок (Tencent HY 3D) — сначала C4D для iPad; следить за выходом на десктоп.",
-                   "Adobe: Premiere Beta 27.1 (Paper Edit — слух с форума); Cineware AE 2027 не работает с C4D 2027 — следить за фиксом.",
+                   "Adobe: Premiere Beta 27.1 (Paper Edit — слух с форума); Cineware AE 2027 не работает с C4D 2027 — следить за фиксом. v27 — только Apple silicon; v28 — блок установки на Windows 10.",
                    "TikTok: начался рождественский сезон звуков/переходов — следить в virlo.ai/trends/2026-11 и 2026-12.",
                    "CapCut World London — ноябрь 2026 (точная дата не найдена). CapCut 20.0: только APK-тирдаун (04.11).",
                    "30.11.2026: конец скидок на Kling 4.0 (Kling, Runway) и перевод legacy-планов Runway.",
@@ -690,6 +731,11 @@
                    "Праздничный рекламный сезон 2026: John Lewis (03.11, live-action), Coca-Cola AI (3-й год). Dior — критика за AI (дата не подтверждена). Следить за реакцией."
                ],
     "reports":  [
+                    {
+                        "date":  "2026-11-25",
+                        "preview":  "«My Moon My Man» couple montage перешёл в стадию Fading всего через сутки после пика. Вся волна заняла окол…",
+                        "html":  "🎬 \u003cb\u003eТренды монтажа — 25.11.2026\u003c/b\u003e\n\n⚡ \u003cb\u003eГлавное за сегодня\u003c/b\u003e\n• «My Moon My Man» couple montage перешёл в стадию Fading всего через сутки после пика. Вся волна заняла около месяца (26.10 → 25.11), в 3 раза короче переходов «смены образа».\n• Adobe напоминает: видеоприложения версии 27 (Premiere, AE, Media Encoder, Audition) работают только на Apple silicon. На Intel-маках остаётся 26.x.\n• Новых релизов AI-моделей и монтажек за сутки нет. Скидки на Kling 4.0 заканчиваются 30.11.\n\n📱 \u003cb\u003eShort-form\u003c/b\u003e\n• 📉 \u003cb\u003e«My Moon My Man» угасает.\u003c/b\u003e По месячному трекеру Virlo — Fading, 1 971 ролик и 1 931 автор (вчера был Peaking). За первые дни недели 136 постов против 608 неделей раньше (−78%). Новые монтажи под этот звук делать поздно. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n• 🆕 \u003cb\u003eНовые форматы недели.\u003c/b\u003e «We felt the mog across the gym»: 45 постов против 8 неделей раньше. «POV: you\u0027re the villain but…» — 27 постов. «I wish for straight teeth Willow» вырос до 68 (был 2). Неделя только началась, цифры частичные. \u003ca href=\"https://virlo.ai/trending-on-tiktok-this-week\"\u003eисточник\u003c/a\u003e\n• 📈 Из свежих держатся «He wanna pay full price» (Fresh, 674 ролика) и «In this town everybody goes out partying except me» (Fresh, 572, впервые 13.11). На пике «Shoulder carry mirror selfie» — 588 роликов. Рождественские тренды в трекере по-прежнему только танцы, без цифр. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n• 🆕 \u003cb\u003eInstagram Effect Builder.\u003c/b\u003e С 09.11 бесплатный веб-инструмент для создания AI-эффектов для Stories (пока США, 18+). Ещё один шаг к тому, что эффекты делают сами креаторы, а не только студии AR. \u003ca href=\"https://stackinfluence.com/blog/november-2026-social-media-news-and-updates-for-creators\"\u003eисточник\u003c/a\u003e\n\n✨ \u003cb\u003eMotion design\u003c/b\u003e\n• 🆕 \u003cb\u003eСвязка Autograph ↔ Cinema 4D.\u003c/b\u003e В осеннем релизе Maxon 2027 анимированные элементы, камеры и свет из C4D копируются прямо в Autograph. Там же — процедурный скаттер в C4D 2027 и шумы Maxon Noise для Universe. Релиз октябрьский, но связки в базе ещё не было. Для моушна это способ собрать 3D-сцену в C4D, а графику и титры доделать в Autograph без экспорта. \u003ca href=\"https://www.redsharknews.com/maxon-2027-cinema-4d-scatter-autograph-mcp?hs_amp=true\"\u003eисточник\u003c/a\u003e\n• 📈 \u003cb\u003eАйдентика как моушн-система.\u003c/b\u003e Прогнозы на 2027 (Lovart, Fueler) сходятся: шрифт становится главным визуалом, а логотип нужно сразу проектировать как систему движений, а не анимировать статичный знак потом. Источники — вендорские блоги, это мнение, а не исследование. \u003ca href=\"https://www.lovart.ai/ru/blog/design-trends-2027\"\u003eисточник\u003c/a\u003e\n• Свежего выпуска Motion Mondays нет, следующий — 30.11.\n\n🎬 \u003cb\u003eКино, клипы, реклама\u003c/b\u003e\n• 📈 \u003cb\u003eJohn Lewis «Gloria and Pickles»\u003c/b\u003e получил 5.6★ System1 — лучший результат бренда с «Excitable Edgar» (2019). Kantar при этом считает, что ролику не хватает эмоционального удара. Финального рейтинга рождественских роликов System1 пока нет. \u003ca href=\"https://news.designrush.com/john-lewis-saatchi-2026-christmas-ad-backlash\"\u003eисточник\u003c/a\u003e\n• 🆕 \u003cb\u003eМонтаж диалогового кино.\u003c/b\u003e MPA опубликовала интервью с монтажёром Alan Baumgarten о фильме Аарона Соркина «The Social Reckoning» («Making the Argument Sing», 06.11). Детали приёмов из выдачи не видны — стоит прочитать целиком, если монтируешь интервью и talking head. \u003ca href=\"https://www.motionpictures.org/category/interviews/editor/\"\u003eисточник\u003c/a\u003e\n• Других заметных новых работ за сутки не найдено.\n\n🤖 \u003cb\u003eAI и софт\u003c/b\u003e\n• 🆕 \u003cb\u003eAdobe v27 — только Apple silicon.\u003c/b\u003e Premiere, After Effects, Media Encoder и Audition с версии 27.0 требуют M1 и новее. На Intel-маках можно остаться на 26.x, патчи безопасности для неё продолжатся. На Windows с версии 28.0 установка на Windows 10 будет заблокирована. Если у клиента или в студии старый Intel-мак, проекты 27.0 он не откроет. \u003ca href=\"https://community.adobe.com/announcements-504/important-notice-end-of-support-for-intel-based-macs-in-upcoming-v27-releases-1634129\"\u003eисточник\u003c/a\u003e\n• Новых версий Premiere (27.0), AE (27.0 / beta 27.1), Resolve (21.2), CapCut и новых видеомоделей Kling, Runway, Veo, Pika за сутки не найдено. Скидки на Kling 4.0 у Kling и Runway действуют до 30.11.\n\n🧪 \u003cb\u003eПопробуй сегодня\u003c/b\u003e\nЛоготип как моушн-система в After Effects. Возьми любой знак и сделай для него три коротких состояния в отдельных прекомпах: появление (1 с), бесконечный луп (2 с, с Loop Out) и уход (0,5 с). Вынеси в Essential Graphics общий цвет, скорость (через Slider и time remapping) и текст подписи. Экспортируй как .mogrt и собери в Premiere три варианта: заставку рилса, плашку в углу и финальную карточку. Получится шаблон, который клиент может переиспользовать, а не одна анимация.\n\n📚 \u003cb\u003eАгент узнал\u003c/b\u003e\nФорматы на основе звука и монтажа под трек живут около месяца и падают с пика за сутки («My Moon My Man»: 26.10 → Fading 25.11), а визуальные семейства переходов — около 3 месяцев. Шаблон под звук надо выпускать в первые 1–2 недели.\n"
+                    },
                     {
                         "date":  "2026-11-24",
                         "preview":  "Upside Down transition по данным Virlo перешёл в стадию Fading (628 роликов), так что почти трёхмесячная во…",
