@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-11-25",
+    "updated":  "2026-11-26",
     "trends":  [
                    {
                        "name":  "Микро-истории \u003c 7 сек",
@@ -107,9 +107,9 @@
                        "dirKey":  "short",
                        "status":  "📉",
                        "first":  "2026-11-20",
-                       "last":  "2026-11-25",
-                       "count":  6,
-                       "note":  "25.11 — Fading, 1 971 / 1 931; неделя 136 vs 608 (−78%); жизнь ~1 мес; 24.11 — Peaking, 1 521 / 1 485; 23.11 — 1 408 / 1 382, Rising; Virlo: Rising, first seen 26.10; 21.11 — 1 290; 22.11 — 1 360 роликов / 1 336 авторов (№2 месяца)"
+                       "last":  "2026-11-26",
+                       "count":  7,
+                       "note":  "26.11 — месячная таблица снова Peaking, 2 559 / 2 415, first seen теперь 15.10; неделя 210 vs 868 (−76%); 25.11 — Fading, 1 971 / 1 931; неделя 136 vs 608 (−78%); жизнь ~1 мес; 24.11 — Peaking, 1 521 / 1 485; 23.11 — 1 408 / 1 382, Rising; Virlo: Rising, first seen 26.10; 21.11 — 1 290; 22.11 — 1 360 роликов / 1 336 авторов (№2 месяца)"
                    },
                    {
                        "name":  "Рождественский контент в TikTok (танцы «Last Christmas X Phat», «How Christmas Dances Will Look This Year»)",
@@ -137,19 +137,39 @@
                        "dirKey":  "short",
                        "status":  "📈",
                        "first":  "2026-11-22",
-                       "last":  "2026-11-25",
-                       "count":  4,
-                       "note":  "25.11 — Fresh, 674; «In this town everybody goes out partying except me» — Fresh, 572, first seen 13.11; 24.11 — Fresh, 647 / 643; 23.11 — Fresh, 603 / 599; Virlo 22.11: Fresh, first seen 08.11, 592 ролика"
+                       "last":  "2026-11-26",
+                       "count":  5,
+                       "note":  "26.11 — месячно Rising, 667; неделя 53 vs 375 (−86%) — скоро Fading; 25.11 — Fresh, 674; «In this town everybody goes out partying except me» — Fresh, 572, first seen 13.11; 24.11 — Fresh, 647 / 643; 23.11 — Fresh, 603 / 599; Virlo 22.11: Fresh, first seen 08.11, 592 ролика"
                    },
                    {
                        "name":  "Новые форматы недели: «I wish for straight teeth Willow», «Boom Clap confetti pop», «We felt the mog across the gym», «POV: you\u0027re the villain but…»",
                        "dir":  "Short-form",
                        "dirKey":  "short",
-                       "status":  "🆕",
+                       "status":  "📈",
                        "first":  "2026-11-24",
-                       "last":  "2026-11-25",
-                       "count":  2,
-                       "note":  "25.11 — Willow 68 (было 2), mog 45 (было 8), villain 27, Boom Clap 48; «Shoulder carry mirror selfie» Peaking, 588 (first seen 18.09); Virlo weekly 24.11: Willow 67 постов (неделей раньше 1), Boom Clap 34"
+                       "last":  "2026-11-26",
+                       "count":  3,
+                       "note":  "26.11 — Willow 70 vs 3 (единственный реальный рост); Boom Clap 57 vs 127, mog 54 vs 62, «In this town…» 52 vs 262 — уже падают; 25.11 — Willow 68 (было 2), mog 45 (было 8), villain 27, Boom Clap 48; «Shoulder carry mirror selfie» Peaking, 588 (first seen 18.09); Virlo weekly 24.11: Willow 67 постов (неделей раньше 1), Boom Clap 34"
+                   },
+                   {
+                       "name":  "Эдиты под GTA VI (звуки саундтрека, HUD-стилизация «миссия»)",
+                       "dir":  "Short-form",
+                       "dirKey":  "short",
+                       "status":  "🆕",
+                       "first":  "2026-11-26",
+                       "last":  "2026-11-26",
+                       "count":  1,
+                       "note":  "Virlo week 23.11: «Flower In A Hurricane» 414 (TikTok №2) / 194 (IG №1), GTA SA Theme 127, GTA 6 Song 125, Vice City 66; полиция Дербишира — погоня в HUD-стиле; дата релиза игры не подтверждена первоисточником"
+                   },
+                   {
+                       "name":  "«Thank You Baby Dance»",
+                       "dir":  "Short-form",
+                       "dirKey":  "short",
+                       "status":  "🆕",
+                       "first":  "2026-11-26",
+                       "last":  "2026-11-26",
+                       "count":  1,
+                       "note":  "Virlo monthly: Peaking, first seen 26.09, 1 239 / 1 122"
                    },
                    {
                        "name":  "Instagram Effect Builder (AI-эффекты для Stories, веб)",
@@ -497,9 +517,9 @@
                        "dirKey":  "cinema",
                        "status":  "📈",
                        "first":  "2026-11-13",
-                       "last":  "2026-11-24",
-                       "count":  3,
-                       "note":  "24.11 — LEGO «Holiday Workshop» 74 с (Michael Gracey, Framestore, Daft Punk), Disney «The Invisible Horse» 3 мин (Dougal Wilson, Blinkink, 09.11); 23.11 — Tesco 3-мин «cinematic» фильм (Marketing Week); Waitrose 6 мин, Debenhams 4; Asda 4×30 с + social edit; Sports Direct 60 с + 5×10 с"
+                       "last":  "2026-11-26",
+                       "count":  4,
+                       "note":  "26.11 — LEGO: продакшн Partizan London + Loveboat, вышел 05.11 (lego.com); 24.11 — LEGO «Holiday Workshop» 74 с (Michael Gracey, Framestore, Daft Punk), Disney «The Invisible Horse» 3 мин (Dougal Wilson, Blinkink, 09.11); 23.11 — Tesco 3-мин «cinematic» фильм (Marketing Week); Waitrose 6 мин, Debenhams 4; Asda 4×30 с + social edit; Sports Direct 60 с + 5×10 с"
                    },
                    {
                        "name":  "Грейдинг внутри Premiere (Color Mode GA)",
@@ -645,11 +665,11 @@
                        "name":  "AI-разделение звука и Generative Remove в видео",
                        "dir":  "AI/софт",
                        "dirKey":  "ai",
-                       "status":  "🆕",
+                       "status":  "📈",
                        "first":  "2026-11-12",
-                       "last":  "2026-11-12",
-                       "count":  1,
-                       "note":  "Premiere: Separate Crosstalk, Separate Sound Source, Enhance Audio; Generative Remove — бета"
+                       "last":  "2026-11-26",
+                       "count":  2,
+                       "note":  "26.11 — TV Technology (09.11): AI-расширение Pro Tools для разделения на элементы (только заголовок); Premiere: Separate Crosstalk, Separate Sound Source, Enhance Audio; Generative Remove — бета"
                    },
                    {
                        "name":  "Консистентные персонажи в CapCut («My Reference», CapCut 20.0)",
@@ -665,11 +685,11 @@
                        "name":  "Kandinsky 6.0 Video (Сбер): видео с синхронным звуком до 5 с",
                        "dir":  "AI/софт",
                        "dirKey":  "ai",
-                       "status":  "🆕",
+                       "status":  "📈",
                        "first":  "2026-11-23",
-                       "last":  "2026-11-23",
-                       "count":  1,
-                       "note":  "3dnews; препринт arXiv 04.10.2026 — не свежий, в базе не было"
+                       "last":  "2026-11-26",
+                       "count":  2,
+                       "note":  "26.11 — 3dnews 15.11: доступна в ГигаЧате, Full HD, речь+музыка+эмбиент; 3dnews; препринт arXiv 04.10.2026 — не свежий, в базе не было"
                    },
                    {
                        "name":  "Проверка AI-происхождения контента",
@@ -710,6 +730,7 @@
                      "2026-11-23: Форматы TikTok сползают из Peaking в Fading за сутки (loading, «While they\u0027re out partying») — реагировать надо в первую неделю после стадии Fresh. Ручная живопись/стоп-моушн в рекламе вышли за пределы ритейла: авто (Porsche, Em Cooper) и fashion (Prada, Levi\u0027s).",
                      "2026-11-24: Семейство переходов «смены образа» прожило ~3 месяца (Upside Down: 27.08 → Fading 24.11) — подтверждён типичный срок жизни формата. 3D-пакеты всё чаще стартуют с захвата реальности или AI-болванки, а не с моделинга с нуля (Gaussian splats в Blender 5.3, HY 3D в C4D). Праздничные хиро-фильмы делают звёздные режиссёры кино (Gracey, Wilson) — реклама и кино окончательно сливаются по продакшну.",
                      "2026-11-25: Форматы на основе звука/монтажа под трек живут ~1 месяц и падают с пика за сутки («My Moon My Man»: 26.10 → Peaking 24.11 → Fading 25.11), визуальные семейства переходов — ~3 месяца. Шаблон под звук выпускать в первые 1–2 недели после стадии Fresh. Смена поколения железа (Adobe v27 только Apple silicon) — ещё одна причина фиксировать версии софта на проект и проверять совместимость с клиентом.",
+                     "2026-11-26: Крупные поп-культурные релизы (GTA VI) за неделю захватывают топ звуков сразу в TikTok и Instagram, оттесняя даже рождественский сезон. Под ожидаемые события выгодно готовить шаблон (HUD/титры/ритм) заранее. Стадии месячного трекера Virlo ненадёжны (Fading ↔ Peaking за сутки) — решения принимать по недельной динамике постов.",
                      "Заметка о поиске: недельная страница Virlo (trending-on-tiktok-this-week) в начале недели даёт частичные данные — проценты падения в понедельник/вторник не показательны.",
                      "Заметка о поиске: по short-form и рекламе выдача забита вендорскими SEO-блогами без свежих дат; надёжнее — newsroom CapCut, RedShark, Newsshooter, No Film School, Digital Production, AWN, School of Motion (Motion Mondays открывать напрямую по URL вида /blog/motion-mondays-\u003cмесяц\u003e-\u003cдень\u003e-2026), blog.google, помесячный трекер virlo.ai/trends/ГГГГ-ММ (стадии и даты трендов TikTok/IG). The Drum и Creative Bloq через WebFetch возвращают пустую страницу — брать факты из сниппетов поиска с оговоркой. По MAX/крупным событиям лучше сразу mode \"extended\"."
                  ],
@@ -717,7 +738,9 @@
                    "Adobe MAX 2026 прошёл 10–12.11. Следить: выход Generative Media Tool/аудио-инструментов из беты, страницы What\u0027s New Premiere/AE; локальный MCP для CC — начало 2027.",
                    "Apple: FCP с MotionVFX вышел 17.11 (только Creator Studio); разовая покупка FCP ($299.99) новинок не получает — следить, будут ли её обновлять.",
                    "School of Motion: Figma Design for Motion вышел 23.11; следующий Motion Mondays — 30.11 (URL /blog/motion-mondays-november-30-2026); Black Friday 27.11–02.12 (−25% годовой All-Access); All Flows 2027 — в мае.",
-                   "Resolve: актуальная версия 21.2 (04.11). Blender: 5.3 (10.11).",
+                   "Resolve: актуальная версия 21.2 (04.11; + тач на MacBook Pro PROLED XDR). Blender: 5.3 (10.11).",
+                   "Black Friday 27.11 / Cyber Monday 30.11: aescripts −25% и MotionApe −33% до 04.12 (CG Channel 18.11), Magic Automa AI −40% до 30.11.",
+                   "GTA VI: звуки игры заняли топ TikTok/IG (Virlo, неделя 23.11) — следить, перейдёт ли в устойчивый визуальный формат (HUD-эдиты).",
                    "Maxon: AI-генерация 3D-болванок (Tencent HY 3D) — сначала C4D для iPad; следить за выходом на десктоп.",
                    "Adobe: Premiere Beta 27.1 (Paper Edit — слух с форума); Cineware AE 2027 не работает с C4D 2027 — следить за фиксом. v27 — только Apple silicon; v28 — блок установки на Windows 10.",
                    "TikTok: начался рождественский сезон звуков/переходов — следить в virlo.ai/trends/2026-11 и 2026-12.",
@@ -731,6 +754,11 @@
                    "Праздничный рекламный сезон 2026: John Lewis (03.11, live-action), Coca-Cola AI (3-й год). Dior — критика за AI (дата не подтверждена). Следить за реакцией."
                ],
     "reports":  [
+                    {
+                        "date":  "2026-11-26",
+                        "preview":  "Неделю в звуках TikTok и Reels захватила GTA VI: «Flower In A Hurricane» из саундтрека игры на 2-м месте в …",
+                        "html":  "🎬 \u003cb\u003eТренды монтажа — 26.11.2026\u003c/b\u003e\n\n⚡ \u003cb\u003eГлавное за сегодня\u003c/b\u003e\n• Неделю в звуках TikTok и Reels захватила GTA VI: «Flower In A Hurricane» из саундтрека игры на 2-м месте в TikTok и на 1-м в Instagram, рядом темы San Andreas и Vice City.\n• «My Moon My Man» в месячном трекере снова Peaking (2 559 роликов), но за неделю постов в 4 раза меньше (210 против 868), так что волна всё равно уходит.\n• Начинается Black Friday: скидки на плагины AE идут до 4.12, у School of Motion с 27.11.\n\n📱 \u003cb\u003eShort-form\u003c/b\u003e\n• 🆕 \u003cb\u003eЭдиты под GTA VI.\u003c/b\u003e По Virlo за 7 дней «Flower In A Hurricane (feat. Tame Impala, SZA…)» — 414 роликов в TikTok и 194 рилса (№1). В топ-5 Instagram ещё «GTA San Andreas Theme» (127) и «GTA 6 Song» (125). Формат подхватывают даже официальные аккаунты: полиция Дербишира смонтировала погоню в стиле игры с HUD. Для монтажёра это готовый сезонный шаблон «жизнь как миссия». \u003ca href=\"https://virlo.ai/trending-on-tiktok-this-week\"\u003eисточник\u003c/a\u003e · \u003ca href=\"https://attackofthefanboy.com/news/uk-police-just-dropped-the-most-brutal-gta-vi-tiktok-edit-yet-against-a-driver-couldve-just-waited-a-few-more-weeks-for-gta-6-to-drop/\"\u003eпример\u003c/a\u003e\n• 📉 \u003cb\u003e«My Moon My Man»\u003c/b\u003e: в месячном трекере опять Peaking, 2 559 / 2 415, а за неделю всего 210 постов против 868 (−76%). Стадии Virlo скачут, верь недельным цифрам. \u003ca href=\"https://virlo.ai/trends/2026-11\"\u003eисточник\u003c/a\u003e\n• 📈 \u003cb\u003e«I wish for straight teeth Willow»\u003c/b\u003e: 70 постов против 3 неделей раньше, единственный формат с реальным ростом. Остальные «новые» (Boom Clap, «mog across the gym», «In this town…») уже падают. 🆕 На пике «Thank You Baby Dance», 1 239 роликов. \u003ca href=\"https://virlo.ai/trending-on-tiktok-this-week\"\u003eисточник\u003c/a\u003e\n\n✨ \u003cb\u003eMotion design\u003c/b\u003e\n• 🆕 \u003cb\u003eBlack Friday для моушна.\u003c/b\u003e По сводке CG Channel aescripts + aeplugins дают −25% на часть плагинов до 4.12, MotionApe (MoBar, MoPack, Doodles) — −33% до 4.12. У School of Motion −25% на годовой All-Access с 27.11 по 2.12. Если планировал купить скрипты, сейчас подходящая неделя. \u003ca href=\"https://www.cgchannel.com/?p=180263\"\u003eисточник\u003c/a\u003e\n• Нового выпуска Motion Mondays нет, следующий 30.11. Других заметных релизов за сутки не найдено.\n\n🎬 \u003cb\u003eКино, клипы, реклама\u003c/b\u003e\n• 📈 \u003cb\u003eLEGO «Holiday Workshop»\u003c/b\u003e: по официальной новости LEGO продакшн Partizan London и Loveboat, режиссёр Michael Gracey, трек Daft Punk «One More Time», вышел 05.11. Ещё один хиро-фильм от режиссёра кино. \u003ca href=\"https://www.lego.com/en-ae/aboutus/news/2026/november/the-lego-group-unveils-its-2026-holiday-ad\"\u003eисточник\u003c/a\u003e\n• Финального рейтинга System1 пока нет, свежих заметных работ за сутки не найдено.\n\n🤖 \u003cb\u003eAI и софт\u003c/b\u003e\n• 📈 \u003cb\u003eKandinsky 6.0 Video\u003c/b\u003e доступна в «ГигаЧате»: Full HD с речью, музыкой и звуками окружения в одной генерации (новость 3DNews от 15.11). \u003ca href=\"https://3dnews.ru/1149527/sber-vipustil-kandinsky-60-video-iimodel-dlya-generatsii-video-s-sinhronnim-zvukom\"\u003eисточник\u003c/a\u003e\n• 🆕 \u003cb\u003eResolve 21.2\u003c/b\u003e теперь работает с тачем на MacBook Pro с PROLED XDR. Тестов пока нет. \u003ca href=\"https://www.newsshooter.com/2026/11/04/blackmagic-design-davinci-resolve-21-2/\"\u003eисточник\u003c/a\u003e\n• Новых видеомоделей (Kling, Runway, Veo, Pika) и обновлений Premiere/AE/CapCut за сутки не найдено. Скидки на Kling 4.0 заканчиваются 30.11.\n\n🧪 \u003cb\u003eПопробуй сегодня\u003c/b\u003e\n«Миссия выполнена» в After Effects. Возьми обычный ролик (дорога в магазин, сборы на съёмку). Сверху положи свой HUD: шейповую мини-карту в углу с маской-кругом и движущейся точкой, полоски здоровья и денег, счётчик денег через Slider Control + экспрешн Math.round(). В финале крупный титр «MISSION PASSED» с наездом 110→100% (Easy Ease) и вспышкой Glow. Монтируй склейки в бит трека, а графику рисуй сам, без логотипов игры. Сохрани как .mogrt, чтобы клиент менял текст.\n\n📚 \u003cb\u003eАгент узнал\u003c/b\u003e\nБольшие релизы поп-культуры (GTA VI) за неделю забирают весь топ звуков в обеих соцсетях, вытесняя рождественские. На такие события шаблон (HUD, титры, музыка) надо готовить заранее.\n"
+                    },
                     {
                         "date":  "2026-11-25",
                         "preview":  "«My Moon My Man» couple montage перешёл в стадию Fading всего через сутки после пика. Вся волна заняла окол…",
