@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-11-26",
+    "updated":  "2026-11-27",
     "trends":  [
                    {
                        "name":  "Микро-истории \u003c 7 сек",
@@ -107,9 +107,9 @@
                        "dirKey":  "short",
                        "status":  "📉",
                        "first":  "2026-11-20",
-                       "last":  "2026-11-26",
-                       "count":  7,
-                       "note":  "26.11 — месячная таблица снова Peaking, 2 559 / 2 415, first seen теперь 15.10; неделя 210 vs 868 (−76%); 25.11 — Fading, 1 971 / 1 931; неделя 136 vs 608 (−78%); жизнь ~1 мес; 24.11 — Peaking, 1 521 / 1 485; 23.11 — 1 408 / 1 382, Rising; Virlo: Rising, first seen 26.10; 21.11 — 1 290; 22.11 — 1 360 роликов / 1 336 авторов (№2 месяца)"
+                       "last":  "2026-11-27",
+                       "count":  8,
+                       "note":  "27.11 — неделя 311 vs 977 (−68%), стадия Peaking; 26.11 — месячная таблица снова Peaking, 2 559 / 2 415, first seen теперь 15.10; неделя 210 vs 868 (−76%); 25.11 — Fading, 1 971 / 1 931; неделя 136 vs 608 (−78%); жизнь ~1 мес; 24.11 — Peaking, 1 521 / 1 485; 23.11 — 1 408 / 1 382, Rising; Virlo: Rising, first seen 26.10; 21.11 — 1 290; 22.11 — 1 360 роликов / 1 336 авторов (№2 месяца)"
                    },
                    {
                        "name":  "Рождественский контент в TikTok (танцы «Last Christmas X Phat», «How Christmas Dances Will Look This Year»)",
@@ -119,7 +119,7 @@
                        "first":  "2026-11-21",
                        "last":  "2026-11-25",
                        "count":  5,
-                       "note":  "25.11 — в топ-8 недели рождественских форматов нет, только ссылки без цифр; 24.11 — без изменений, без цифр; 23.11 — те же 2 танца, без цифр; Virlo 21.11: без стадии/цифр; 22.11 — Mariah Carey «It\u0027s Time» из списка пропал, добавились рождественские танцы"
+                       "note":  "27.11 — в топе недели рождественского по-прежнему нет; 25.11 — в топ-8 недели рождественских форматов нет, только ссылки без цифр; 24.11 — без изменений, без цифр; 23.11 — те же 2 танца, без цифр; Virlo 21.11: без стадии/цифр; 22.11 — Mariah Carey «It\u0027s Time» из списка пропал, добавились рождественские танцы"
                    },
                    {
                        "name":  "«While they\u0027re out partying btw» (контраст «они тусуются — я…»)",
@@ -137,9 +137,9 @@
                        "dirKey":  "short",
                        "status":  "📈",
                        "first":  "2026-11-22",
-                       "last":  "2026-11-26",
-                       "count":  5,
-                       "note":  "26.11 — месячно Rising, 667; неделя 53 vs 375 (−86%) — скоро Fading; 25.11 — Fresh, 674; «In this town everybody goes out partying except me» — Fresh, 572, first seen 13.11; 24.11 — Fresh, 647 / 643; 23.11 — Fresh, 603 / 599; Virlo 22.11: Fresh, first seen 08.11, 592 ролика"
+                       "last":  "2026-11-27",
+                       "count":  6,
+                       "note":  "27.11 — неделя 115 vs 476 (−76%); 26.11 — месячно Rising, 667; неделя 53 vs 375 (−86%) — скоро Fading; 25.11 — Fresh, 674; «In this town everybody goes out partying except me» — Fresh, 572, first seen 13.11; 24.11 — Fresh, 647 / 643; 23.11 — Fresh, 603 / 599; Virlo 22.11: Fresh, first seen 08.11, 592 ролика"
                    },
                    {
                        "name":  "Новые форматы недели: «I wish for straight teeth Willow», «Boom Clap confetti pop», «We felt the mog across the gym», «POV: you\u0027re the villain but…»",
@@ -147,19 +147,19 @@
                        "dirKey":  "short",
                        "status":  "📈",
                        "first":  "2026-11-24",
-                       "last":  "2026-11-26",
-                       "count":  3,
-                       "note":  "26.11 — Willow 70 vs 3 (единственный реальный рост); Boom Clap 57 vs 127, mog 54 vs 62, «In this town…» 52 vs 262 — уже падают; 25.11 — Willow 68 (было 2), mog 45 (было 8), villain 27, Boom Clap 48; «Shoulder carry mirror selfie» Peaking, 588 (first seen 18.09); Virlo weekly 24.11: Willow 67 постов (неделей раньше 1), Boom Clap 34"
+                       "last":  "2026-11-27",
+                       "count":  4,
+                       "note":  "27.11 — Willow 81 vs 5 (рост); Boom Clap 83 vs 185, mog 72 vs 116, «In this town» 54 vs 370 (−85%); 26.11 — Willow 70 vs 3 (единственный реальный рост); Boom Clap 57 vs 127, mog 54 vs 62, «In this town…» 52 vs 262 — уже падают; 25.11 — Willow 68 (было 2), mog 45 (было 8), villain 27, Boom Clap 48; «Shoulder carry mirror selfie» Peaking, 588 (first seen 18.09); Virlo weekly 24.11: Willow 67 постов (неделей раньше 1), Boom Clap 34"
                    },
                    {
                        "name":  "Эдиты под GTA VI (звуки саундтрека, HUD-стилизация «миссия»)",
                        "dir":  "Short-form",
                        "dirKey":  "short",
-                       "status":  "🆕",
+                       "status":  "📈",
                        "first":  "2026-11-26",
-                       "last":  "2026-11-26",
-                       "count":  1,
-                       "note":  "Virlo week 23.11: «Flower In A Hurricane» 414 (TikTok №2) / 194 (IG №1), GTA SA Theme 127, GTA 6 Song 125, Vice City 66; полиция Дербишира — погоня в HUD-стиле; дата релиза игры не подтверждена первоисточником"
+                       "last":  "2026-11-27",
+                       "count":  2,
+                       "note":  "27.11 — Reels: Flower 186 (№1), GTA 6 Song 131, San Andreas 107, Vice City 81; TikTok Flower 369 (№2), №1 — «dark passenger» 400; Virlo week 23.11: «Flower In A Hurricane» 414 (TikTok №2) / 194 (IG №1), GTA SA Theme 127, GTA 6 Song 125, Vice City 66; полиция Дербишира — погоня в HUD-стиле; дата релиза игры не подтверждена первоисточником"
                    },
                    {
                        "name":  "«Thank You Baby Dance»",
@@ -337,9 +337,9 @@
                        "dirKey":  "motion",
                        "status":  "🔥",
                        "first":  "2026-11-10",
-                       "last":  "2026-11-24",
-                       "count":  8,
-                       "note":  "24.11 — BUCK Sydney: рукотворные титры NodeFest (SoM 23.11); 23.11 — Em Cooper: фильм Porsche «The Long Way to \"I Do\"» маслом покадрово (Tonic DNA, B\u0026T/Motionographer); 19.11 — System1: 2 ролика Aardman в топ-8 с 5.9★; The Drum 09.11: праздничный сезон «dominated by handcrafted animation». Videobolt, Designity; 13.11 — праздничная реклама: Prada рисованная анимация, Barbour × Aardman стоп-моушн, JD «сырая» съёмка; 18.11 — Prada карандаш по бумаге вместо CG, Dunkin\u0027 рисованная анимация (Creative Bloq)"
+                       "last":  "2026-11-27",
+                       "count":  9,
+                       "note":  "27.11 — Starbucks «Perfect Harmony» (Anomaly, 30 с): Geoff McFetridge рисует Sharpie на стаканах, 2-й год; Garagefarm прогноз 2027: рисованная, 2D/3D-гибрид, ретро; 24.11 — BUCK Sydney: рукотворные титры NodeFest (SoM 23.11); 23.11 — Em Cooper: фильм Porsche «The Long Way to \"I Do\"» маслом покадрово (Tonic DNA, B\u0026T/Motionographer); 19.11 — System1: 2 ролика Aardman в топ-8 с 5.9★; The Drum 09.11: праздничный сезон «dominated by handcrafted animation». Videobolt, Designity; 13.11 — праздничная реклама: Prada рисованная анимация, Barbour × Aardman стоп-моушн, JD «сырая» съёмка; 18.11 — Prada карандаш по бумаге вместо CG, Dunkin\u0027 рисованная анимация (Creative Bloq)"
                    },
                    {
                        "name":  "3D-текст с материалами в AE (Substance по граням, слои как текстуры, Contour Paint)",
@@ -457,9 +457,9 @@
                        "dirKey":  "cinema",
                        "status":  "📈",
                        "first":  "2026-11-19",
-                       "last":  "2026-11-25",
-                       "count":  4,
-                       "note":  "25.11 — John Lewis «Gloria and Pickles» 5.6★ — лучший с 2019, Kantar: мало эмоций; финала System1 нет; 21.11 — ppc.land: Morrisons и Sainsbury\u0027s делят 1-е (5.9★, Spike 1.68), супермаркеты 7/12, John Lewis 5.6★; 20.11 — Aldi: 7-й подряд ролик с 5+★; System1 12.11: топ-4 — супермаркеты (Morrisons, Sainsbury\u0027s, M\u0026S, Aldi), 8 роликов 5.9★; Aldi Kevin 5.9★ 4-й раз за 5 лет (17.11)"
+                       "last":  "2026-11-27",
+                       "count":  5,
+                       "note":  "27.11 — ассетом может быть и техника: Starbucks тот же иллюстратор/Sharpie, меняется только трек («low-risk», DesignRush 06.11); 25.11 — John Lewis «Gloria and Pickles» 5.6★ — лучший с 2019, Kantar: мало эмоций; финала System1 нет; 21.11 — ppc.land: Morrisons и Sainsbury\u0027s делят 1-е (5.9★, Spike 1.68), супермаркеты 7/12, John Lewis 5.6★; 20.11 — Aldi: 7-й подряд ролик с 5+★; System1 12.11: топ-4 — супермаркеты (Morrisons, Sainsbury\u0027s, M\u0026S, Aldi), 8 роликов 5.9★; Aldi Kevin 5.9★ 4-й раз за 5 лет (17.11)"
                    },
                    {
                        "name":  "Приём «невидимого персонажа» (Disney «The Invisible Horse»)",
@@ -702,6 +702,16 @@
                        "note":  "Пилот CapCut; SynthID в Gemini Omni"
                    },
                    {
+                       "name":  "Плёночные LUT/луки Generation 6 Color Science в Resolve 21.2",
+                       "dir":  "AI/софт",
+                       "dirKey":  "ai",
+                       "status":  "🆕",
+                       "first":  "2026-11-27",
+                       "last":  "2026-11-27",
+                       "count":  1,
+                       "note":  "Newsshooter 04.11: + рендер до 5× на M5 Pro/Max (заявление BMD), тач MacBook Pro"
+                   },
+                   {
                        "name":  "Apple Creator Studio Nov: MotionVFX в FCP/Motion, Generate Fill",
                        "dir":  "AI/софт",
                        "dirKey":  "ai",
@@ -731,6 +741,7 @@
                      "2026-11-24: Семейство переходов «смены образа» прожило ~3 месяца (Upside Down: 27.08 → Fading 24.11) — подтверждён типичный срок жизни формата. 3D-пакеты всё чаще стартуют с захвата реальности или AI-болванки, а не с моделинга с нуля (Gaussian splats в Blender 5.3, HY 3D в C4D). Праздничные хиро-фильмы делают звёздные режиссёры кино (Gracey, Wilson) — реклама и кино окончательно сливаются по продакшну.",
                      "2026-11-25: Форматы на основе звука/монтажа под трек живут ~1 месяц и падают с пика за сутки («My Moon My Man»: 26.10 → Peaking 24.11 → Fading 25.11), визуальные семейства переходов — ~3 месяца. Шаблон под звук выпускать в первые 1–2 недели после стадии Fresh. Смена поколения железа (Adobe v27 только Apple silicon) — ещё одна причина фиксировать версии софта на проект и проверять совместимость с клиентом.",
                      "2026-11-26: Крупные поп-культурные релизы (GTA VI) за неделю захватывают топ звуков сразу в TikTok и Instagram, оттесняя даже рождественский сезон. Под ожидаемые события выгодно готовить шаблон (HUD/титры/ритм) заранее. Стадии месячного трекера Virlo ненадёжны (Fading ↔ Peaking за сутки) — решения принимать по недельной динамике постов.",
+                     "2026-11-27: Фирменным ассетом бренда может быть не персонаж, а техника исполнения (линия Sharpie Starbucks у одного иллюстратора 2 года подряд, меняется только трек). Моушн-дизайнеру выгодно упаковывать свой стиль в пресеты/шаблоны под повторные сезоны клиента. Поп-культурная волна (GTA VI) держит топ звуков вторую неделю, рождественский сезон в TikTok так и не стартовал с переходами.",
                      "Заметка о поиске: недельная страница Virlo (trending-on-tiktok-this-week) в начале недели даёт частичные данные — проценты падения в понедельник/вторник не показательны.",
                      "Заметка о поиске: по short-form и рекламе выдача забита вендорскими SEO-блогами без свежих дат; надёжнее — newsroom CapCut, RedShark, Newsshooter, No Film School, Digital Production, AWN, School of Motion (Motion Mondays открывать напрямую по URL вида /blog/motion-mondays-\u003cмесяц\u003e-\u003cдень\u003e-2026), blog.google, помесячный трекер virlo.ai/trends/ГГГГ-ММ (стадии и даты трендов TikTok/IG). The Drum и Creative Bloq через WebFetch возвращают пустую страницу — брать факты из сниппетов поиска с оговоркой. По MAX/крупным событиям лучше сразу mode \"extended\"."
                  ],
@@ -754,6 +765,11 @@
                    "Праздничный рекламный сезон 2026: John Lewis (03.11, live-action), Coca-Cola AI (3-й год). Dior — критика за AI (дата не подтверждена). Следить за реакцией."
                ],
     "reports":  [
+                    {
+                        "date":  "2026-11-27",
+                        "preview":  "GTA VI держит звуки вторую неделю: в топ-5 Instagram четыре трека, связанных с игрой, «Flower In A Hurrican…",
+                        "html":  "🎬 \u003cb\u003eТренды монтажа — 27.11.2026\u003c/b\u003e\n\n⚡ \u003cb\u003eГлавное за сегодня\u003c/b\u003e\n• GTA VI держит звуки вторую неделю: в топ-5 Instagram четыре трека, связанных с игрой, «Flower In A Hurricane» №2 в TikTok.\n• Starbucks второй год подряд делает праздничный ролик, нарисованный маркером Sharpie прямо на стаканах. Ручная графика в рекламе остаётся на пике.\n• В DaVinci Resolve 21.2 появились LUT и плёночные луки Generation 6 Color Science. Свежих релизов AI-моделей за сутки нет.\n\n📱 \u003cb\u003eShort-form\u003c/b\u003e\n• 📈 \u003cb\u003eЭдиты под GTA VI.\u003c/b\u003e По Virlo (неделя с 23.11) в Reels «Flower In A Hurricane» — 186 рилсов (№1), «GTA 6 Song» — 131, тема San Andreas — 107, «Vice City» — 81. В TikTok трек на 2-м месте (369 роликов), №1 — оригинальный звук «dark passenger» (400). Рождественских форматов в топе по-прежнему нет. \u003ca href=\"https://virlo.ai/trending-on-tiktok-this-week\"\u003eисточник\u003c/a\u003e\n• 📈 \u003cb\u003e«I wish for straight teeth Willow»\u003c/b\u003e: 81 пост против 5 неделей раньше, это единственный формат с реальным ростом. Всё остальное в топ-8 падает: «My Moon My Man» −68% (311), «He wanna pay full price» −76%, «In this town…» −85%. \u003ca href=\"https://virlo.ai/trending-on-tiktok-this-week\"\u003eисточник\u003c/a\u003e\n• Новых функций монтажа в Reels, Shorts и CapCut за сутки не найдено. Анонсированные агентный режим CapCut и плагин в ChatGPT пока без дат.\n\n✨ \u003cb\u003eMotion design\u003c/b\u003e\n• 🔥 \u003cb\u003eРукотворная линия.\u003c/b\u003e Ролик Starbucks «Perfect Harmony» (30 с, агентство Anomaly) нарисовал маркером Sharpie на стаканах иллюстратор Geoff McFetridge: маленькие музыканты под «Happy Together». Линия повторяет почерк бариста, который пишет имена на стаканах. Тот же художник второй год подряд, меняется только песня, то есть стиль работает как фирменный ассет бренда. \u003ca href=\"https://news.designrush.com/starbucks-holiday-film-album-anomaly-interscope-records\"\u003eисточник\u003c/a\u003e\n• 📈 \u003cb\u003eПрогнозы на 2027.\u003c/b\u003e Garagefarm ждёт роста рисованной анимации, гибридов 2D/3D и ретро-фактур. Это совпадает с прогнозами Lovart и Fueler в базе. Источники — блоги студий, это мнения. \u003ca href=\"https://garagefarm.net/blog/motion-graphics-design-trends\"\u003eисточник\u003c/a\u003e\n\n🎬 \u003cb\u003eКино, клипы, реклама\u003c/b\u003e\n• 📈 \u003cb\u003eПовторяемые ассеты бренда.\u003c/b\u003e Starbucks оставляет художника и технику, меняя трек каждый год. DesignRush называет это «low-risk»-подходом. Пример того, как визуальный стиль становится таким же ассетом, как персонаж (Aldi Kevin, John Lewis). \u003ca href=\"https://news.designrush.com/starbucks-holiday-film-album-anomaly-interscope-records\"\u003eисточник\u003c/a\u003e\n• Финального рейтинга рождественских роликов System1 пока нет. Заметных новых работ за сутки не найдено.\n\n🤖 \u003cb\u003eAI и софт\u003c/b\u003e\n• 🆕 \u003cb\u003eResolve 21.2: цвет.\u003c/b\u003e Кроме тача на MacBook Pro, в обновлении есть LUT и плёночные луки Blackmagic Generation 6 Color Science, а также рендер до 5× быстрее на M5 Pro/Max (по данным Blackmagic). Обновление бесплатное, перед установкой Blackmagic советует сделать бэкап библиотеки. \u003ca href=\"https://www.newsshooter.com/2026/11/04/blackmagic-design-davinci-resolve-21-2/\"\u003eисточник\u003c/a\u003e\n• Новых видеомоделей (Kling, Runway, Veo, Pika) и обновлений Premiere/AE за сутки не найдено. Скидки на Kling 4.0 заканчиваются 30.11, Black Friday на плагины AE идёт до 4.12.\n\n🧪 \u003cb\u003eПопробуй сегодня\u003c/b\u003e\nАнимация «маркером по предмету» в After Effects. Сними крупно кружку или стакан, затрекай поверхность (Mocha AE или Track Camera) и прикрепи к ней шейповый слой. Нарисуй персонажа пером с неровной обводкой 6–8 px, анимируй Trim Paths, а потом поставь Posterize Time 8–12 fps и лёгкий Wiggle Paths, чтобы линия «кипела». Добавь Turbulent Displace с маленьким значением для неровного края. Сохрани стиль как пресет, чтобы переиспользовать в серии роликов.\n\n📚 \u003cb\u003eАгент узнал\u003c/b\u003e\nФирменной может быть не только персонаж, но и техника исполнения (линия маркером Starbucks два года подряд). Моушн-дизайнеру выгодно упаковывать стиль в пресеты и шаблоны для повторных сезонов клиента.\n"
+                    },
                     {
                         "date":  "2026-11-26",
                         "preview":  "Неделю в звуках TikTok и Reels захватила GTA VI: «Flower In A Hurricane» из саундтрека игры на 2-м месте в …",
